@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 18,
-  "latest_version_name": "1.17",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.17/UTS_Chart_Android_v1.17_20261129.apk",
-  "notes": "Security fix: silent auto-login no longer exposes the saved password via the show-password toggle."
+  "latest_version_code": 19,
+  "latest_version_name": "1.18",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.18/UTS_Chart_Android_v1.18_20261129.apk",
+  "notes": "Fix: NSE/Zerodha candle times were showing 5h30m early since v1.0 - corrected."
 }
