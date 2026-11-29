@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 15,
-  "latest_version_name": "1.14",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.14/UTS_Chart_Android_v1.14_20261129.apk",
-  "notes": "In-app update checker + downloader (Check for Updates, in the Menu tab)."
+  "latest_version_code": 16,
+  "latest_version_name": "1.15",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.15/UTS_Chart_Android_v1.15_20261129.apk",
+  "notes": "Security fix: self-update downloader now uses internal storage + verifies the downloaded file's package name before installing."
 }
