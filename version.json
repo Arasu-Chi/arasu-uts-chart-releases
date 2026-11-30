@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 23,
-  "latest_version_name": "1.22",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.22/UTS_Chart_Android_v1.22_20261130.apk",
-  "notes": "Status bar fix, Trade Type rename, dropdown toolbar, search auto-hide, 2/4-chart multi-view."
+  "latest_version_code": 24,
+  "latest_version_name": "1.23",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.23/UTS_Chart_Android_v1.23_20261130.apk",
+  "notes": "Real status-bar fix, app icon, Draw tool + Ray/Price Range, Refresh + stale-chart banner, symbol-switch freeze fix, named Watchlists, Portfolio tab, Fetch Data."
 }
