@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 28,
-  "latest_version_name": "1.27",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.27/UTS_Chart_Android_v1.27_20261130.apk",
-  "notes": "Added Upstox as a third broker (Index-only: NIFTY 50 / NIFTY BANK) - sign in with your own separate Upstox Developer app so a second person's usage doesn't share Angel One's rate-limit quota."
+  "latest_version_code": 29,
+  "latest_version_name": "1.28",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.28/UTS_Chart_Android_v1.28_20261130.apk",
+  "notes": "Fix: Upstox login screen was showing nothing (missing domStorageEnabled - Upstox's login page needs localStorage). Login failures now show a clear message instead of a blank/silent dialog."
 }
