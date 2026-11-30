@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 31,
-  "latest_version_name": "1.30",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.30/UTS_Chart_Android_v1.30_20261130.apk",
-  "notes": "Fix: Upstox candles failed with 'invalid instrument key format' after a successful login - a URL-encoding bug (space was encoded as '+' instead of '%20' in the instrument key's path)."
+  "latest_version_code": 32,
+  "latest_version_name": "1.31",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.31/UTS_Chart_Android_v1.31_20261130.apk",
+  "notes": "Fix: the Upstox/Zerodha login popup was sizing itself to a near-invisible sliver instead of a real screen - now explicitly sized to fill most of the screen."
 }
