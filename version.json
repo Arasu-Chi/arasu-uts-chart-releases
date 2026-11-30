@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 27,
-  "latest_version_name": "1.26",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.26/UTS_Chart_Android_v1.26_20261130.apk",
-  "notes": "Trade Setup (was Trade Type) now fully premium with all 7 scanners + R:R/position sizing; multi-chart tab strip; Rectangle/R:R Position draw tools; Volume indicator with color/period settings."
+  "latest_version_code": 28,
+  "latest_version_name": "1.27",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.27/UTS_Chart_Android_v1.27_20261130.apk",
+  "notes": "Added Upstox as a third broker (Index-only: NIFTY 50 / NIFTY BANK) - sign in with your own separate Upstox Developer app so a second person's usage doesn't share Angel One's rate-limit quota."
 }
