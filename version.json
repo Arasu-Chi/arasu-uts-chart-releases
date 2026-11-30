@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 24,
-  "latest_version_name": "1.23",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.23/UTS_Chart_Android_v1.23_20261130.apk",
-  "notes": "Real status-bar fix, app icon, Draw tool + Ray/Price Range, Refresh + stale-chart banner, symbol-switch freeze fix, named Watchlists, Portfolio tab, Fetch Data."
+  "latest_version_code": 25,
+  "latest_version_name": "1.24",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.24/UTS_Chart_Android_v1.24_20261130.apk",
+  "notes": "Live scanner signals (Swing, Option Buy) on the chart — Premium feature. Contact Arasu to upgrade if you see an upgrade prompt."
 }
