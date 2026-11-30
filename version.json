@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 29,
-  "latest_version_name": "1.28",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.28/UTS_Chart_Android_v1.28_20261130.apk",
-  "notes": "Fix: Upstox login screen was showing nothing (missing domStorageEnabled - Upstox's login page needs localStorage). Login failures now show a clear message instead of a blank/silent dialog."
+  "latest_version_code": 30,
+  "latest_version_name": "1.29",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.29/UTS_Chart_Android_v1.29_20261130.apk",
+  "notes": "Fix: Upstox login was closing on its own while typing the mobile number - v1.28's own error-detection was too broad (sub-resource errors + any URL containing 'error'). Now only reacts to a real page failure or the actual Upstox redirect."
 }
