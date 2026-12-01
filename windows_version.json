@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.19",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.19/UTS_Chart_Setup_1.19.exe",
-  "notes": "App settings added (account, broker credentials, data fetch, update + version). Premium Trade Setup tab now shows lock/unlock in bright colours."
+  "latest_version": "1.20",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.20/UTS_Chart_Setup_1.20.exe",
+  "notes": "Refresh data now shows live progress and per-source results. Includes v1.19 App settings and premium lock/unlock colours."
 }
