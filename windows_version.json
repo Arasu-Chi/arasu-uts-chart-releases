@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.21",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.21/UTS_Chart_Setup_1.21.exe",
-  "notes": "Fix: 'no candle data (token/session unavailable)' - Upstox date-range limits now handled, so 5m/15m/60m charts load."
+  "latest_version": "1.22",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.22/UTS_Chart_Setup_1.22.exe",
+  "notes": "Today's day/week/month candles; local data store (candles, option chain, OI) with daily auto-collection; option chain works with Upstox alone."
 }
