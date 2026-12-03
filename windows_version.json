@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.22",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.22/UTS_Chart_Setup_1.22.exe",
-  "notes": "Today's day/week/month candles; local data store (candles, option chain, OI) with daily auto-collection; option chain works with Upstox alone."
+  "latest_version": "1.23",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.23/UTS_Chart_Setup_1.23.exe",
+  "notes": "Broker-free chart: today's live candle loads from Upstox public data with no sign-in or daily token; optional long-lived Upstox token field."
 }
