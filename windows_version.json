@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.26",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.26/UTS_Chart_Setup_1.26.exe",
-  "notes": "New app icon in the exe, shortcuts, taskbar and title bar."
+  "latest_version": "1.27",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.27/UTS_Chart_Setup_1.27.exe",
+  "notes": "Payment: Basic (Rs 100) and Premium (Rs 499) now open secure Razorpay payment pages."
 }
