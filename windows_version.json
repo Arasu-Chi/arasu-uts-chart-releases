@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.28",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.28/UTS_Chart_Setup_1.28.exe",
-  "notes": "Account and sign-in improvements; Basic (Rs 100) and Premium (Rs 499) payment links."
+  "latest_version": "1.29",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.29/UTS_Chart_Setup_1.29.exe",
+  "notes": "Payment screen now shows a QR code for Basic (Rs 100) and Premium (Rs 499) - scan with any phone camera or UPI app."
 }
