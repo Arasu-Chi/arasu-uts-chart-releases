@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.27",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.27/UTS_Chart_Setup_1.27.exe",
-  "notes": "Payment: Basic (Rs 100) and Premium (Rs 499) now open secure Razorpay payment pages."
+  "latest_version": "1.28",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.28/UTS_Chart_Setup_1.28.exe",
+  "notes": "Account and sign-in improvements; Basic (Rs 100) and Premium (Rs 499) payment links."
 }
