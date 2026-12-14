@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 41,
-  "latest_version_name": "1.40",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.40/UTS_Chart_Android_v1.40_20261214.apk",
-  "notes": "Upstox: editable Redirect URL (fixes UDAPI100068 when it differs from localhost:8080). New button to clear all saved broker details."
+  "latest_version_code": 42,
+  "latest_version_name": "1.41",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.41/UTS_Chart_Android_v1.41_20261214.apk",
+  "notes": "Zerodha: Menu fetch now uses Zerodha's own symbol numbers, clearer error for unknown symbols (no more false 'sign in again'), daily history capped at Zerodha's 2000-day limit."
 }
