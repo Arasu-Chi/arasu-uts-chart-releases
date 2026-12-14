@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.36",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.36/UTS_Chart_Setup_1.36.exe",
-  "notes": "Adds Dhan sign-in (paste your Dhan access token; chart history needs Dhan's paid Data API plan) alongside Fyers, Angel One, Zerodha and Upstox."
+  "latest_version": "1.37",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.37/UTS_Chart_Setup_1.37.exe",
+  "notes": "Sign-in page now has a 'No API key?' option (Zerodha/Groww users can open the chart without any broker login) with a short guide to free Fyers / Angel One data."
 }
