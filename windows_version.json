@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.31",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.31/UTS_Chart_Setup_1.31.exe",
-  "notes": "Fixes the page-not-loading error in v1.29/v1.30. Clean default chart (Demand/Supply + EMA 20/50/100/200). Payment QR screen."
+  "latest_version": "1.32",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.32/UTS_Chart_Setup_1.32.exe",
+  "notes": "New UTS logo. Subscribe to continue: pick Basic or Premium, pay by QR, plan switches on automatically. Forgot-password by email."
 }
