@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.35",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.35/UTS_Chart_Setup_1.35.exe",
-  "notes": "Adds Fyers sign-in (free API) as a chart data source; Options & Flow and OI/strategy indicators remain Premium."
+  "latest_version": "1.36",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.36/UTS_Chart_Setup_1.36.exe",
+  "notes": "Adds Dhan sign-in (paste your Dhan access token; chart history needs Dhan's paid Data API plan) alongside Fyers, Angel One, Zerodha and Upstox."
 }
