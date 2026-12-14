@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.32",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.32/UTS_Chart_Setup_1.32.exe",
-  "notes": "New UTS logo. Subscribe to continue: pick Basic or Premium, pay by QR, plan switches on automatically. Forgot-password by email."
+  "latest_version": "1.33",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.33/UTS_Chart_Setup_1.33.exe",
+  "notes": "Adds a Reset my password button on the signed-in screen. Includes the monthly Subscribe-to-continue flow with automatic activation."
 }
