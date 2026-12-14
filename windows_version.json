@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.33",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.33/UTS_Chart_Setup_1.33.exe",
-  "notes": "Adds a Reset my password button on the signed-in screen. Includes the monthly Subscribe-to-continue flow with automatic activation."
+  "latest_version": "1.34",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.34/UTS_Chart_Setup_1.34.exe",
+  "notes": "Options & Flow and the Open-interest / RA-strategy indicators are now Premium features (locked for basic accounts); all other indicators stay free."
 }
