@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 37,
-  "latest_version_name": "1.36",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.36/UTS_Chart_Android_v1.36_20261214.apk",
-  "notes": "Zerodha and Upstox secrets are now saved (encrypted) on the phone, today's Zerodha sign-in is reused, and the keyboard now opens on broker login pages."
+  "latest_version_code": 38,
+  "latest_version_name": "1.37",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.37/UTS_Chart_Android_v1.37_20261214.apk",
+  "notes": "If Zerodha rejects the saved sign-in token, the app now forgets it so the next Continue to Zerodha login signs in fresh."
 }
