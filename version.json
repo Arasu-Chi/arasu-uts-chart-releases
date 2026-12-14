@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 44,
-  "latest_version_name": "1.43",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.43/UTS_Chart_Android_v1.43_20261214.apk",
-  "notes": "New: 'Continue without a broker login' - index charts (NIFTY, BANKNIFTY, FINNIFTY) from a free public feed for Zerodha/Groww users with no API key."
+  "latest_version_code": 45,
+  "latest_version_name": "1.44",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.44/UTS_Chart_Android_v1.44_20261214.apk",
+  "notes": "No-broker mode now charts NSE stocks too (plus FINNIFTY and MIDCPNIFTY), from a free public feed - no broker login or API key needed."
 }
