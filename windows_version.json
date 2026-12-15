@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.42",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.42/UTS_Chart_Setup_1.42.exe",
-  "notes": "Volume bars now draw on NIFTY / BANKNIFTY / FINNIFTY. New: your own named charts with their own indicator set-up. New: Lists tab with many Watchlists and Portfolios (qty, average price, value, profit/loss). Saved on your profile and restored after updates."
+  "latest_version": "1.43",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.43/UTS_Chart_Setup_1.43.exe",
+  "notes": "New: Rs 50 Lite plan (everything in Basic, delayed candles from a free feed, no broker). The free chart now falls back to a Yahoo Finance backup feed (delayed about 15 minutes) if the main free feed fails, and says so on the chart. First-time screen now reads 'Free chart (delayed data)'."
 }
