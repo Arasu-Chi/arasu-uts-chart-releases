@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 48,
-  "latest_version_name": "1.47",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.47/UTS_Chart_Android_v1.47_20261215.apk",
-  "notes": "The app now checks for a new version when it opens, before sign-in, and offers Update now / Later. Includes the sign-in redesign: remembers your login ID, Forgot password by email, one-time Basic/Live choice, Broker connections page with how-to steps (Angel One signs in by itself daily)."
+  "latest_version_code": 50,
+  "latest_version_name": "1.49",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.49/UTS_Chart_Android_v1.49_20261215.apk",
+  "notes": "Rs 50 Lite plan (everything in Basic, delayed candles from a free feed, no broker). Free chart now has a Yahoo backup feed if the main free feed fails (delayed about 15 min). Clearer sign-in: update check before login and old Account ID hint."
 }
