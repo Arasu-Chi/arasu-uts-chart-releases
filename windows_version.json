@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.40",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.40/UTS_Chart_Setup_1.40.exe",
-  "notes": "Added Sign out and 'Clear all saved details & start fresh' buttons so you can wipe saved logins and broker keys on this PC and register or sign in again."
+  "latest_version": "1.41",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.41/UTS_Chart_Setup_1.41.exe",
+  "notes": "Basic plan: plain chart with day/month/year on the bottom axis, Volume, all trend indicators plus RSI, MACD and OBV. Pivot, Demand/Supply, OI/option chain, patterns, Dow and strategy setups are Premium. Your indicator set-up and drawings are saved on your profile and restored after every update. Premium opens on Swing Trading with NIFTY."
 }
