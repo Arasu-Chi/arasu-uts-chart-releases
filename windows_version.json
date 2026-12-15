@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.37",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.37/UTS_Chart_Setup_1.37.exe",
-  "notes": "Sign-in page now has a 'No API key?' option (Zerodha/Groww users can open the chart without any broker login) with a short guide to free Fyers / Angel One data."
+  "latest_version": "1.39",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.39/UTS_Chart_Setup_1.39.exe",
+  "notes": "New sign-in and settings flow: choose Basic chart or Live data after sign-in; one Settings > Broker connections page with step-by-step how-to for each broker; broker secrets saved encrypted and kept across updates; Angel One signs in by itself every day once its PIN and TOTP key are saved."
 }
