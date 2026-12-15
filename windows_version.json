@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.41",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.41/UTS_Chart_Setup_1.41.exe",
-  "notes": "Basic plan: plain chart with day/month/year on the bottom axis, Volume, all trend indicators plus RSI, MACD and OBV. Pivot, Demand/Supply, OI/option chain, patterns, Dow and strategy setups are Premium. Your indicator set-up and drawings are saved on your profile and restored after every update. Premium opens on Swing Trading with NIFTY."
+  "latest_version": "1.42",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.42/UTS_Chart_Setup_1.42.exe",
+  "notes": "Volume bars now draw on NIFTY / BANKNIFTY / FINNIFTY. New: your own named charts with their own indicator set-up. New: Lists tab with many Watchlists and Portfolios (qty, average price, value, profit/loss). Saved on your profile and restored after updates."
 }
