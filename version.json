@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 47,
-  "latest_version_name": "1.46",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.46/UTS_Chart_Android_v1.46_20261215.apk",
-  "notes": "Sign-in redesign: remembers your login ID, Forgot password by email, one-time Basic/Live choice, Broker connections page with how-to steps (Angel One signs in by itself daily). Old Account ID users can now add email + mobile and set their own password."
+  "latest_version_code": 48,
+  "latest_version_name": "1.47",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.47/UTS_Chart_Android_v1.47_20261215.apk",
+  "notes": "The app now checks for a new version when it opens, before sign-in, and offers Update now / Later. Includes the sign-in redesign: remembers your login ID, Forgot password by email, one-time Basic/Live choice, Broker connections page with how-to steps (Angel One signs in by itself daily)."
 }
