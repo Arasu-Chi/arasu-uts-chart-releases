@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 50,
-  "latest_version_name": "1.49",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.49/UTS_Chart_Android_v1.49_20261215.apk",
-  "notes": "Rs 50 Lite plan (everything in Basic, delayed candles from a free feed, no broker). Free chart now has a Yahoo backup feed if the main free feed fails (delayed about 15 min). Clearer sign-in: update check before login and old Account ID hint."
+  "latest_version_code": 51,
+  "latest_version_name": "1.50",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.50/UTS_Chart_Android_v1.50_20261215.apk",
+  "notes": "Fix: if a login is already saved on the phone, the app no longer opens straight into the chart. It shows 'Signing in as ...' for 4 seconds with a 'Not you? Use another account / Register' button, so you can register or switch account."
 }
