@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.39",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.39/UTS_Chart_Setup_1.39.exe",
-  "notes": "New sign-in and settings flow: choose Basic chart or Live data after sign-in; one Settings > Broker connections page with step-by-step how-to for each broker; broker secrets saved encrypted and kept across updates; Angel One signs in by itself every day once its PIN and TOTP key are saved."
+  "latest_version": "1.40",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.40/UTS_Chart_Setup_1.40.exe",
+  "notes": "Added Sign out and 'Clear all saved details & start fresh' buttons so you can wipe saved logins and broker keys on this PC and register or sign in again."
 }
