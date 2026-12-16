@@ -1,6 +1,6 @@
 {
-  "latest_version_code": 53,
-  "latest_version_name": "1.52",
-  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.52/UTS_Chart_Android_v1.52_20261216.apk",
-  "notes": "Set-up data now opens in its own full-screen panel (button: Set-up data) so the chart stays clear: strategy signals, Option Chain + Price, OI Walls for Option Buy / Option Sell, and the Futures planner. Includes the full premium pack from v1.51."
+  "latest_version_code": 54,
+  "latest_version_name": "1.53",
+  "apk_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/v1.53/UTS_Chart_Android_v1.53_20261216.apk",
+  "notes": "Automatic history: Daily (5 years) and 1-hour (1 year) candles for any NSE symbol you open are now fetched and kept up to date by the UTS server, then joined with the live feed. Includes everything from v1.52."
 }

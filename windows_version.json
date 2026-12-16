@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.44",
-  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.44/UTS_Chart_Setup_1.44.exe",
-  "notes": "Premium pack: new Premium indicators (Supertrend, Bollinger, Keltner, Donchian, Ichimoku, Stochastic, ADX/DMI, CCI, MFI, Williams %R, ROC), 3 chart strategies, Option Chain + Price, OI Walls for the Option Buy / Option Sell windows, and a Futures set-up planner. The strategy data opens in its own window (button: Set-up data) so the chart stays clear."
+  "latest_version": "1.45",
+  "installer_url": "https://github.com/Arasu-Chi/arasu-uts-chart-releases/releases/download/windows-v1.45/UTS_Chart_Setup_1.45.exe",
+  "notes": "Automatic history: Daily (5 years) and 1-hour (1 year) candles for any NSE symbol you open are now fetched and kept up to date by the UTS server and saved on this PC, then joined with the live feed. Includes everything from v1.44 (premium pack, Set-up data window)."
 }
