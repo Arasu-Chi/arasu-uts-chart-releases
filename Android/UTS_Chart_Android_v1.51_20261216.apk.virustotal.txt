@@ -1,0 +1,5 @@
+UTS Chart UTS_Chart_Android_v1.51_20261216.apk - VirusTotal result
+Date checked : 2026-12-16 (new upload, via API)
+Detections   : 0 malicious, 0 suspicious, out of 63 engines (no security vendor flagged this file)
+SHA-256      : 57c1d8b6c3c5a18edf1f3431fe626ccd690155c3debe60867d4132b3dec9dc80
+Report link  : https://www.virustotal.com/gui/file/57c1d8b6c3c5a18edf1f3431fe626ccd690155c3debe60867d4132b3dec9dc80
